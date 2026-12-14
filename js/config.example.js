@@ -8,7 +8,7 @@
  * 3. 'js/config.js' is git-ignored to prevent accidental exposure in repositories.
  */
 
-export const TMDB_API_KEY = '75d1e962c2fcfff766edfe211bdc7d8a';
+export const TMDB_API_KEY = 'your_tmdb_api_here';
 export const TMDB_BASE_URL = 'https://api.themoviedb.org/3';
 export const TMDB_IMAGE_BASE_URL = 'https://image.tmdb.org/t/p';
 
