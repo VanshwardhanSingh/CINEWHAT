@@ -6,5 +6,5 @@
 
 export const TMDB_BASE_URL = 'https://api.themoviedb.org/3';
 export const TMDB_IMAGE_BASE_URL = 'https://image.tmdb.org/t/p';
-export const TMDB_API_KEY = '7b9059a9b5f0b277be4847da049ab82a';
+export const TMDB_API_KEY = 'your_tmdb_api_here';
 
